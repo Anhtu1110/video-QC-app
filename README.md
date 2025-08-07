@@ -14,6 +14,3 @@ A simple Streamlit app template for you to modify!
 
 2. Run the app
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
